@@ -1,0 +1,12 @@
+myenv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+.DS_Store
+*.log
+*.db
+.ipynb_checkpoints/
+*.bak*
